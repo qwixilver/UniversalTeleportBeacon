@@ -1,0 +1,8 @@
+{
+  "author" : "Ron Hoffecker / ChatGPT",
+  "description" : "Adds a cheap, zero-value universal teleport bookmark flag craftable by hand from the start of the game.",
+  "friendlyName" : "Universal Teleport Beacon",
+  "link" : "",
+  "name" : "UniversalTeleportBeacon",
+  "version" : "1.6.0"
+}
