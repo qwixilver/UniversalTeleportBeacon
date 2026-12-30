@@ -28,3 +28,7 @@ Uses Starbound's built-in destination-only teleporter interface and an additive 
 ## Credits
 
 Created by Qwixilver. The flag artwork is original to this project.
+
+## Steam Workshop
+
+[Subscribe to Universal Teleport Beacon](https://steamcommunity.com/sharedfiles/filedetails/?id=3866581220)
