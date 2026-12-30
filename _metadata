@@ -2,7 +2,7 @@
   "author" : "Ron Hoffecker / ChatGPT",
   "description" : "Adds a cheap, zero-value universal teleport bookmark flag craftable by hand from the start of the game.",
   "friendlyName" : "Universal Teleport Beacon",
-  "link" : "",
+  "link" : "https://github.com/qwixilver/UniversalTeleportBeacon",
   "name" : "UniversalTeleportBeacon",
-  "version" : "1.6.0"
+  "version" : "1.0.0"
 }
